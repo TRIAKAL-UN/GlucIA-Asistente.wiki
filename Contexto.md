@@ -18,7 +18,19 @@ Desarrollar una solución tecnológica desde la ingeniería electrónica que con
 ---
 
 ### **Alcance**
-Se trabajó en base a un TRL 1-2, lo que significa que se está en una fase muy temprana del desarrollo.
+Este proyecto alcanzó un nivel **TRL 1-2**, correspondiente a validación conceptual y desarrollo inicial de prototipos en laboratorio. Se logró la implementación de un sistema funcional de asistencia de IA local usando una **Raspberry Pi 5**, integrando modelos de lenguaje (**TinyLlama**), reconocimiento de voz (**Whisper**) y síntesis de voz (**Piper TTS**), junto a un sistema RAG con base de datos médica.
+
+**El sistema logró:**
+
+- Ejecución local completa (sin conexión a internet).
+- Respuestas auditivas coherentes a preguntas sobre diabetes.
+- Procesamiento de preguntas en lenguaje natural con recuperación de contexto.
+
+**Limitaciones actuales:**
+
+- Compatibilidad incompleta con ciertos módulos de audio dedicados.
+- Latencia superior a la deseada en la transcripción y generación de respuesta.
+- Base de datos preliminar con necesidad de expansión y validación médica.
 
 ---
 
