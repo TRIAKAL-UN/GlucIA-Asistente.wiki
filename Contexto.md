@@ -1,6 +1,6 @@
-Contexto
+#Contexto
 
-**Problemática**
+## **Problemática**
 La diabetes mellitus, una enfermedad metabólica crónica, afecta la capacidad del cuerpo para regular los niveles de glucosa en sangre, generando complicaciones como la hiperglucemia (niveles altos de glucosa) o la hipoglucemia (niveles bajos de glucosa). Estas condiciones son comunes entre los pacientes que reciben tratamiento con insulina, debido a la dificultad de ajustar correctamente las dosis a las necesidades diarias del organismo, las cuales pueden variar por factores como la dieta, el ejercicio, el estrés y el estado general de salud. Si bien existen múltiples tecnologías para el control de glucosa y la administración de insulina, implican que el usuario sea tecnológicamente competente, cuente con una conexión estable a internet, y disponga de los recursos económicos suficientes para acceder a ellos.
 ---
 
