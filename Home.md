@@ -23,7 +23,7 @@ Diabetes, Hipoglucemia, Hiperglucemia, Asistente con IA, Raspberry Pi 5, TinyLla
 ---
 
 ### **Poster o brochure**
-Poster
+![PROBLEMÁTICA](https://github.com/user-attachments/assets/329fc193-eaed-494d-b4ce-3d25e5b9fb8c)
 
 ---
 
