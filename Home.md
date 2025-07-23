@@ -33,6 +33,8 @@ Poster
 ---
 
 ### **Vídeo del proyecto**
-Video
+
+https://github.com/user-attachments/assets/31c02706-d1a3-4d40-957f-73c7effb0a62
+
 
 ---
