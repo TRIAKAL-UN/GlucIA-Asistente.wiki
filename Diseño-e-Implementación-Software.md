@@ -6,7 +6,7 @@ Diagrama de flujo
 ---
 
 ### **Código principal**
-[Ver código GlucIA](./code/glucia_main.py)
+[Ver código GlucIA](./code/Codigo_GlucIA)
 
 ---
 
