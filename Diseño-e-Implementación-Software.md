@@ -6,7 +6,7 @@ Diagrama de flujo
 ---
 
 ### **Código principal**
-[Ver código GlucIA](Codigo_GlucIA)
+[Ver código GlucIA](https://github.com/TRIAKAL-UN/GlucIA-Asistente/blob/main/Codigo_GlucIA)
 
 ---
 
