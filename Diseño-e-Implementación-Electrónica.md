@@ -11,7 +11,7 @@
 <img width="742" height="601" alt="pcb_layout" src="https://github.com/user-attachments/assets/d4eaef94-e41d-4ab1-9fe3-c775f026edb8" />
 
 - **Render 3D:**
-[Render](https://www.youtube.com/watch?v=vw2UtcROK4g)
+<iframe width="560" height="315" src="https://youtu.be/vw2UtcROK4g=1&mute=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 - **PCB fabricada y soldados:**
 Imagen PCB
