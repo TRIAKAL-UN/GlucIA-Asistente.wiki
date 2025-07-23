@@ -28,7 +28,7 @@ Poster
 ---
 
 ### **Imagen tipo banner**
-Imagen Resultado Final
+![WhatsApp Image 2025-07-22 at 22 17 08_372ce8a8](https://github.com/user-attachments/assets/387e4d5f-f6f4-44c0-9b29-0e1c35d5eed1)
 
 ---
 
