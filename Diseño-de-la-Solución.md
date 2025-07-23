@@ -3,12 +3,15 @@
 ## Diseño de la solución
 
 ### **Diagrama de caja negra**
-Diagrama Caja Negra
+
+<img width="1920" height="1080" alt="Diagrama de caja negra " src="https://github.com/user-attachments/assets/1fddd491-fc4c-47bb-b03a-2a3a026fd1b8" />
+
 
 ---
 
 ### **Diagramas tecnológico**
-Diagrama tecnológico
+<img width="1920" height="1080" alt="Diagrama tecnologico" src="https://github.com/user-attachments/assets/e8f6ac84-7b64-41e3-8e09-9e8dfa02072c" />
+
 
 ---
 
