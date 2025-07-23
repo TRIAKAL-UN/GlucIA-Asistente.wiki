@@ -1,3 +1,5 @@
+
+
 ## Diseño de la solución
 
 ### **Diagrama de caja negra**
@@ -11,7 +13,7 @@ Diagrama tecnológico
 ---
 
 ### **Diagrama de flujo general**
-Diagrama
+<img width="507" height="1301" alt="Diagrama_de_flujo_actualizado (1)" src="https://github.com/user-attachments/assets/0602a2e6-5123-442a-b8b2-956fc93299da" />
 
 ---
 
