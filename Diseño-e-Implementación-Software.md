@@ -1,7 +1,7 @@
 ## Diseño e implementación software
 
 ### **Diagrama de flujo**
-Diagrama de flujo
+<img width="507" height="1301" alt="Diagrama_de_flujo_actualizado (1)" src="https://github.com/user-attachments/assets/795df6ab-1af7-4fd3-9099-bf2d0002aedf" />
 
 ---
 
