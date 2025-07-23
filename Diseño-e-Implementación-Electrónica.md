@@ -11,7 +11,11 @@
 <img width="742" height="601" alt="pcb_layout" src="https://github.com/user-attachments/assets/d4eaef94-e41d-4ab1-9fe3-c775f026edb8" />
 
 - **Render 3D:**
-Video
+
+
+https://github.com/user-attachments/assets/8a6dbcf0-a73a-41bc-bbc7-d6f0571ef147
+
+
 
 - **PCB fabricada y soldados:**
 Imagen PCB
