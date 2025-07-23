@@ -11,7 +11,7 @@
 <img width="742" height="601" alt="pcb_layout" src="https://github.com/user-attachments/assets/d4eaef94-e41d-4ab1-9fe3-c775f026edb8" />
 
 - **Render 3D:**
-[Render](https://github.com/TRIAKAL-UN/GlucIA-Asistente/blob/main/Video%20Proyecto%20GlucIA/Video-Proyecto-GlucIA_2025-07-23-06-34-09%20(1).mp4)
+[Render](https://www.youtube.com/watch?v=vw2UtcROK4g)
 
 - **PCB fabricada y soldados:**
 Imagen PCB
