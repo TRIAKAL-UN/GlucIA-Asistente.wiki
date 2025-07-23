@@ -35,6 +35,7 @@ Este proyecto alcanzó un nivel **TRL 1-2**, correspondiente a validación conce
 ---
 
 ### **Ruta**
-Imagen Ruta
+<img width="1131" height="632" alt="Captura de pantalla 2025-07-23 054933" src="https://github.com/user-attachments/assets/ccfaa741-908e-4b82-9f99-dba0d864209c" />
+<img width="1132" height="634" alt="Captura de pantalla 2025-07-23 054946" src="https://github.com/user-attachments/assets/9554ed8a-3be3-4e00-bf7c-a08105351111" />
 
 ---
