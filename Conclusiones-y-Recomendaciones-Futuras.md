@@ -15,6 +15,6 @@ GlucIA demostró la viabilidad técnica de un asistente de IA local para diabete
 ---
 
 ## Referencias
-Referencias anteproyecto
+[Referencias anteproyecto](https://github.com/TRIAKAL-UN/GlucIA-Asistente/blob/main/Anteproyecto/Anteproyecto%20(3).pdf)
 
 ---
