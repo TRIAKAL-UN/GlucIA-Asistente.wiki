@@ -6,7 +6,7 @@
 ---
 
 ### **Evidencias de implementación**
-Foto final
+![WhatsApp Image 2025-07-22 at 22 17 08_372ce8a8](https://github.com/user-attachments/assets/6eee4652-a93e-448e-b1a4-acba66844b62)
 
 ---
 
